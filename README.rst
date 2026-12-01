@@ -1,7 +1,5 @@
 ============= =============
 Master branch |BuildMaster|
-------------- -------------
-Devel branch  |BuildDevel|
 ============= =============
 
 Flow Data Storage library
@@ -73,7 +71,5 @@ Finally, build and install the library:
     $ make
     # make install
 
-.. |BuildMaster| image:: https://github.com/CESNET/libfds/workflows/Build%20and%20tests/badge.svg?branch=master
+.. |BuildMaster| image:: https://github.com/CESNET/libfds/actions/workflows/main.yml/badge.svg?branch=master
    :target: https://github.com/CESNET/libfds/tree/master
-.. |BuildDevel| image:: https://github.com/CESNET/libfds/workflows/Build%20and%20tests/badge.svg?branch=devel
-   :target: https://github.com/CESNET/libfds/tree/devel
